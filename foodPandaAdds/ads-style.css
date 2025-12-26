@@ -1,0 +1,262 @@
+/* --- Global Reset --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    --primary-pink: #D70F64;
+    --dark-bg: #222222;
+    --text-color: #333333;
+    --light-gray: #f9f9f9;
+}
+
+body {
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+
+/* Buttons */
+.btn {
+    padding: 12px 28px;
+    border-radius: 50px; /* Pill shape */
+    font-weight: 700;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: var(--primary-pink);
+    color: white;
+}
+.btn-primary:hover { background-color: #b00c50; }
+
+.btn-white {
+    background-color: white;
+    color: var(--primary-pink);
+}
+.btn-white:hover { background-color: #f0f0f0; }
+
+.btn-sm { padding: 8px 20px; font-size: 12px; }
+
+/* --- Navbar --- */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo { font-size: 22px; font-weight: 700; color: #333; }
+.pink-text { color: var(--primary-pink); }
+
+.nav-links { display: flex; gap: 30px; }
+.nav-links a { font-size: 14px; font-weight: 600; color: #333; }
+.nav-links a:hover { color: var(--primary-pink); }
+
+/* --- Hero Section --- */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://pandaads.foodpanda.com/wp-content/uploads/2024/05/foodpanda-panda-ads.webp');
+    background-size: cover;
+    background-position: center;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    padding: 0 5%;
+    color: white;
+}
+
+.hero h1 { font-size: 48px; line-height: 1.2; margin-bottom: 20px; }
+.hero p { max-width: 500px; margin-bottom: 30px; font-size: 18px; }
+
+/* --- Stats Section --- */
+.stats-section {
+    padding: 80px 5%;
+    text-align: center;
+}
+
+.stats-section h2 { font-size: 32px; margin-bottom: 50px; }
+
+.stats-container {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    flex-wrap: wrap;
+}
+
+.stat-box { display: flex; flex-direction: column; }
+.stat-number { font-size: 48px; font-weight: 700; color: #000; }
+.stat-label { font-size: 14px; color: #666; font-weight: 500; }
+
+/* --- Features Icons --- */
+.features-icons {
+    background-color: var(--light-gray);
+    padding: 80px 5%;
+    text-align: center;
+}
+
+.features-icons h3 { font-size: 28px; margin-bottom: 50px; }
+
+.icons-grid {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.icon-item { max-width: 300px; }
+/* .icon-circle {
+    width: 60px; height: 60px;
+    background: white;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 20px auto;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+} */
+/* .icon-circle i { color: var(--primary-pink); font-size: 24px; } */
+.icon-item h4 { margin-bottom: 10px; font-size: 18px; }
+.icon-item p { font-size: 14px; color: #666; }
+
+/* --- Split Sections (Zig Zag) --- */
+.solutions-wrapper { padding: 80px 5%; }
+.section-title { text-align: center; font-size: 32px; margin-bottom: 60px; }
+
+.split-row {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    margin-bottom: 80px;
+}
+
+.split-row.reverse { flex-direction: row-reverse; }
+
+.split-image { flex: 1; }
+.split-image img { width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+
+.split-text { flex: 1; }
+.split-text h3 { font-size: 28px; margin-bottom: 15px; }
+.split-text p { color: #555; margin-bottom: 25px; }
+
+/* --- Case Studies --- */
+.case-studies {
+    background-color: var(--light-gray);
+    padding: 80px 5%;
+    text-align: center;
+}
+.case-studies h2 { margin-bottom: 50px; }
+
+.cards-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    width: 350px;
+    text-align: left;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.card img { width: 100%; height: 200px; object-fit: cover; }
+.card-body { padding: 25px; }
+.card-body h4 { font-size: 18px; margin-bottom: 20px; line-height: 1.4; }
+
+/* --- Testimonials --- */
+.testimonials { padding: 80px 5%; text-align: center; }
+.testimonials h2 { margin-bottom: 50px; }
+
+.testimonial-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.quote-box {
+    max-width: 350px;
+    padding: 30px;
+    background: white;
+    border: 1px solid #eee;
+    border-radius: 10px;
+}
+.quote-box p { font-style: italic; color: #555; margin-bottom: 20px; }
+.quote-box .author { font-weight: 700; font-size: 12px; color: #999; text-transform: uppercase; }
+
+/* --- Bottom CTA & Brands --- */
+.bottom-cta {
+    background-color: #fff0f6; /* Very light pink */
+    padding: 60px 5%;
+    text-align: center;
+}
+.cta-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.brands-section { padding: 60px 5%; text-align: center; border-bottom: 1px solid #eee; }
+.brands-section h3 { margin-bottom: 30px; font-size: 18px; color: #333; }
+.brands-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    color: #999;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: #000;
+    color: #fff;
+    padding: 60px 5%;
+}
+
+.footer-logo { font-size: 20px; font-weight: bold; margin-bottom: 30px; }
+.footer-cols {
+    display: flex;
+    gap: 100px;
+    flex-wrap: wrap;
+    border-top: 1px solid #333;
+    padding-top: 40px;
+}
+.footer-cols h4 { font-size: 14px; margin-bottom: 20px; }
+.footer-cols ul li { margin-bottom: 10px; font-size: 12px; color: #ccc; cursor: pointer; }
+.footer-cols ul li:hover { color: var(--primary-pink); }
+.copyright { margin-top: 50px; font-size: 12px; color: #555; }
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+    .nav-links { display: none; } /* Simplified mobile nav */
+    .hero h1 { font-size: 32px; }
+    
+    .split-row, .split-row.reverse {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .stats-container, .icons-grid, .cards-grid, .footer-cols {
+        gap: 40px;
+    }
+    
+    .card { width: 100%; }
+}
